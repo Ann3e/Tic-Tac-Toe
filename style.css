@@ -1,0 +1,92 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body{
+    /* height: 100vh; Ensures the container takes full viewport height */
+    /* width: 100vw;  */
+    text-align: center;
+    background-color: #70B77E;
+    color: #065143;
+}
+.line{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    align-items: center;
+    justify-content: center;
+
+    /* height: 70vh;  */
+
+    height: 80vh; /* Ensures the container takes full viewport height*/
+    width: 100vw; /*Ensures the container takes full viewport width  */
+}
+
+.player1, .player2{
+    background-color: blue;
+    padding: 20px;
+    margin: 10px;
+    border-radius:  100px;
+}
+
+.board{
+    display: grid;
+
+    /* now board will always be a 3×3 square grid with evenly sized cells. */
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+
+    gap: 5px;
+}
+
+.cell{
+    background-color: #f1f1f1;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #065143;
+
+}
+
+.player1 {
+    background-color: #E0A890; /* green */
+    color: white;
+}
+.player2 {
+    background-color: #CE1483; /* orange */
+    color: white;
+}
+
+
+#reset-btn{
+    padding: 1rem;
+    color: #065143;
+}
+
+.cell.X {
+  color: #4CAF50; /* green for X */
+}
+
+.cell.O {
+  color: #FF5722; /* orange for O */
+}
+
+.msg-container{
+    font-size:xx-large;
+    padding: 1rem;
+    margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.hide{
+    display: none;
+}
